@@ -12,20 +12,28 @@
   instead of pulling a PostgreSQL service image from Docker Hub
 - Merged [PR #18](https://github.com/esmanurgurleyen/student_information_system/pull/18)
   into `main`
+- Added presentation slides, a live-demo runbook, and presenter Q&A in
+  [PR #27](https://github.com/esmanurgurleyen/student_information_system/pull/27)
+- Restored the remote `develop` branch from the latest `main` commit
 
 ## Validation
 
 - CMake build and unit tests passed
 - PostgreSQL integration tests passed
 - ShellCheck passed
-- The post-merge GitHub Actions run
+- The post-merge Week 3 GitHub Actions run
   [completed successfully](https://github.com/esmanurgurleyen/student_information_system/actions/runs/49906666164)
+- The presentation/docs PR checks
+  [passed successfully](https://github.com/esmanurgurleyen/student_information_system/actions/runs/50301272741)
+
+## Presentation Materials
+
+- [PowerPoint slides](https://github.com/esmanurgurleyen/student_information_system/blob/main/docs/WEEK3_PRESENTATION.pptx)
+- [Demo runbook and presenter Q&A](https://github.com/esmanurgurleyen/student_information_system/blob/main/docs/WEEK3_PRESENTATION.md)
 
 ## Remaining Work
 
-- Prepare presentation slides, a live-demo sequence, and Q&A
 - Publish and verify the final Docker Hub image and v1.0 release
-- Restore the `develop` integration branch
 
 See the [repository](https://github.com/esmanurgurleyen/student_information_system)
 for the source code, installation guide, and user manual.
