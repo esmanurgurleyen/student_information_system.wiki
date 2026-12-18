@@ -8,8 +8,9 @@
 ## Project Status
 
 Week 1 planning, Week 2 Docker/Bash infrastructure, and Week 3 C++ CRUD, CI,
-documentation, and presentation materials are complete. PR #27 merged the
-presentation and documentation follow-up; its GitHub Actions run passed.
+documentation, presentation, and release are complete. PR #27 merged the
+presentation and documentation materials; PR #28 fixed startup from Windows
+Git Bash. Both pull requests passed GitHub Actions.
 
 - [Week 3 Progress](Week-3-Progress)
 - [Week 3 presentation and demo materials](https://github.com/esmanurgurleyen/student_information_system/tree/main/docs)
@@ -18,4 +19,4 @@ presentation and documentation follow-up; its GitHub Actions run passed.
 
 ## Remaining Work
 
-- Publish and verify the final Docker image and v1.0 release
+- Submit the project ZIP to Blackboard using the required student-number filename

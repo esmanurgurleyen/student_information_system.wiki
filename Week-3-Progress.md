@@ -14,6 +14,8 @@
   into `main`
 - Added presentation slides, a live-demo runbook, and presenter Q&A in
   [PR #27](https://github.com/esmanurgurleyen/student_information_system/pull/27)
+- Fixed the Windows Git Bash startup path in
+  [PR #28](https://github.com/esmanurgurleyen/student_information_system/pull/28)
 - Restored the remote `develop` branch from the latest `main` commit
 
 ## Validation
@@ -25,6 +27,15 @@
   [completed successfully](https://github.com/esmanurgurleyen/student_information_system/actions/runs/49906666164)
 - The presentation/docs PR checks
   [passed successfully](https://github.com/esmanurgurleyen/student_information_system/actions/runs/50301272741)
+- The Git Bash startup fix passed its PR checks and was verified locally
+
+## Release
+
+- Docker Hub `v1.0` and `latest` application tags are published:
+  https://hub.docker.com/r/esmanurgurleyen/sis-project-app
+- GitHub release
+  [v1.0.1](https://github.com/esmanurgurleyen/student_information_system/releases/tag/v1.0.1)
+  contains the startup fix
 
 ## Presentation Materials
 
@@ -33,7 +44,7 @@
 
 ## Remaining Work
 
-- Publish and verify the final Docker Hub image and v1.0 release
+- Submit the project ZIP to Blackboard using the required student-number filename
 
 See the [repository](https://github.com/esmanurgurleyen/student_information_system)
 for the source code, installation guide, and user manual.
